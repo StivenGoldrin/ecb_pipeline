@@ -1,0 +1,16 @@
+version: 2
+
+models:
+  - name: stg_ecb_rates
+    description: Cleaned ECB rates. units_per_eur = how many units of the currency 1 EUR buys.
+    columns:
+      - name: rate_date
+        data_tests: [not_null]
+      - name: currency
+        data_tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: ['USD', 'GBP', 'JPY', 'CHF', 'PLN', 'SEK']
+      - name: units_per_eur
+        data_tests: [not_null]

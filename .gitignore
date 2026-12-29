@@ -1,0 +1,7 @@
+.venv-airflow/
+.venv-dbt/
+airflow/
+dbt_ecb/target/
+dbt_ecb/logs/
+__pycache__/
+.DS_Store

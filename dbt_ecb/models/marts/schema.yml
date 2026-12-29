@@ -1,0 +1,12 @@
+version: 2
+
+models:
+  - name: fct_daily_rates
+    description: Daily rate per currency with the change from the previous ECB working day.
+    columns:
+      - name: rate_date
+        data_tests: [not_null]
+      - name: currency
+        data_tests: [not_null]
+      - name: change_pct
+        description: Percent change vs the previous working day; null on a currency's first day.

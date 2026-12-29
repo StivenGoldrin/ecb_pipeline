@@ -1,0 +1,11 @@
+# Copy to ~/.dbt/profiles.yml and set your project ID.
+dbt_ecb:
+  target: dev
+  outputs:
+    dev:
+      type: bigquery
+      method: oauth
+      project: your-gcp-project-id
+      dataset: analytics
+      location: EU
+      threads: 4
